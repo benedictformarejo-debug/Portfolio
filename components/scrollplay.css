@@ -1,0 +1,41 @@
+.sp{max-width:1040px;margin:0 auto}
+.sp section{position:relative}
+
+.sp-intro{min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.sp-big{font-size:clamp(64px,14vw,168px);font-weight:600;letter-spacing:-.06em;line-height:.9;color:var(--fg);display:flex;overflow:hidden;padding-bottom:.12em}
+.sp-ch{display:inline-block}
+.sp-sub{color:var(--fg2);margin-top:20px;font-size:16px}
+.sp-big,.sp-sub{position:relative;z-index:1}
+.sp-walker{position:absolute;left:0;top:0;z-index:2;opacity:0;pointer-events:none}
+.sp-walker svg{overflow:visible !important}
+.sp-arrow{display:inline-block;margin-left:6px;animation:spbob 1.4s ease-in-out infinite}
+@keyframes spbob{50%{transform:translateY(6px)}}
+
+.sp-morph{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.sp-morph svg{width:min(46vh,320px);height:auto;display:block}
+.sp-tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg3)}
+
+.sp-words{min-height:40vh;display:flex;align-items:center}
+.sp-words p{font-size:clamp(28px,4.4vw,52px);letter-spacing:-.04em;line-height:1.15;font-weight:600;max-width:20em;color:var(--fg)}
+
+.sp-lottie{display:block;--w:min(85vh,760px,56vw)}
+.sp-lottie>div{height:220vh}
+.sp-lottie>div>div{position:sticky;top:50%;width:var(--w);margin:0 auto;transform:translateY(-50%) rotate(110deg)}
+.sp-lottie svg{overflow:visible !important}
+.sp-lottie svg>g{clip-path:none !important}
+.sp-lottie>div{position:relative;z-index:2}
+.sp-land{position:relative;z-index:1;margin:0 0 12vh;left:calc(-.43em - var(--w) * .129);text-align:center;white-space:nowrap;font-size:calc(var(--w) * .29);font-weight:600;letter-spacing:-.05em;line-height:1;color:var(--fg)}
+.sp-slot{display:inline-block;width:.24em}
+.sp-floaters{height:120vh;overflow:hidden}
+.sp-card{position:absolute;border-radius:8px;display:grid;place-items:center;font-size:clamp(18px,2vw,26px);font-weight:600;letter-spacing:-.04em;color:rgba(0,0,0,.55);box-shadow:var(--lift)}
+
+.sp-line{padding:12vh 0;color:var(--fg)}
+.sp-line svg{width:100%;height:auto;display:block;overflow:visible}
+
+.sp-strips{overflow:hidden;padding:10vh 0;display:flex;flex-direction:column;gap:8px}
+.sp-strip{display:flex;width:max-content;font-size:clamp(56px,11vw,140px);font-weight:600;letter-spacing:-.06em;line-height:1;color:var(--g2);white-space:nowrap}
+.sp-strip b{color:var(--fg);font-weight:600}
+
+.sp-end{min-height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.sp-end h2{font-size:clamp(40px,7vw,88px);letter-spacing:-.05em;line-height:1;font-weight:600}
+.sp-end p{color:var(--fg2);margin-top:14px}
