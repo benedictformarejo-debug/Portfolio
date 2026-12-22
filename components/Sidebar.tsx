@@ -82,7 +82,7 @@ export default function Sidebar() {
       <div className="group">
         <span className="label">Contact</span>
         {CONTACT.map((c) => (
-          <a key={c.label} href={c.href}>{c.label}</a>
+          <a key={c.label} href={c.href} target="_blank" rel="noopener noreferrer">{c.label}</a>
         ))}
       </div>
       </div>

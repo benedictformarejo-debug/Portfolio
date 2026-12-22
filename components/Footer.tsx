@@ -7,7 +7,7 @@ export default function Footer() {
       <nav className="foot-contact" aria-label="Contact">
         <span className="label">Contact</span>
         {CONTACT.map((c) => (
-          <a key={c.label} href={c.href}>{c.label}</a>
+          <a key={c.label} href={c.href} target="_blank" rel="noopener noreferrer">{c.label}</a>
         ))}
       </nav>
       <span>Benedict Formarejo</span>

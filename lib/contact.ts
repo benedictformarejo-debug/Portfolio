@@ -1,6 +1,5 @@
-// TODO: replace these with your real links
 export const CONTACT = [
-  { label: "Mail", href: "mailto:you@example.com" },
-  { label: "GitHub", href: "https://github.com/" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/" },
+  { label: "Mail", href: "mailto:benedictformarejo@gmail.com" },
+  { label: "GitHub", href: "https://github.com/benedictformarejo-debug" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/benedict-formarejo-1086b537a/" },
 ];
