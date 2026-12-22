@@ -25,7 +25,7 @@ Built with React, Node.js, Supabase, PostgreSQL, GSAP and Framer Motion. Its cod
 
 - [Next.js](https://nextjs.org), React and TypeScript
 - Tailwind CSS and plain CSS
-- GSAP and Lottie for animation
+- GSAP for the scroll animation
 - [Remotion](https://www.remotion.dev) for the motion clips, made in a separate project
 
 ## Run it locally
@@ -46,7 +46,7 @@ Then open [localhost:3000](http://localhost:3000).
 | `app` | Pages and styles |
 | `components` | Sidebar, device mockups, animations |
 | `lib` | Project details, contact links, video settings |
-| `public` | Images, videos and Lottie files |
+| `public` | Images and videos |
 
 ## Contact
 

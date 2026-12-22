@@ -15,6 +15,8 @@ export function videoFor(name?: string) {
 const stills: Record<string, { src: string; bg: string; foot?: string; full?: boolean }> = {
   "oceano-hero": { src: "/oceano/home.jpg", bg: "#1b241d" },
   "oceano-hero-phone": { src: "/oceano/phone-home-2.jpg", bg: "#1b241d", full: true },
+  "oceano-tap": { src: "/oceano/tap-sheet.jpg", bg: "#fff", full: true },
+  "oceano-receipt": { src: "/oceano/tap-done.jpg", bg: "#f5f2ec", full: true },
   "oceano-booking": { src: "/oceano/booking.jpg", bg: "#f5f2ec" },
   "oceano-chat": { src: "/oceano/chat.jpg", bg: "#fff", foot: "#f9fafb" },
   "oceano-dashboard": { src: "/oceano/dashboard.jpg", bg: "#fff" },

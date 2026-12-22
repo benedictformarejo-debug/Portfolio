@@ -78,16 +78,14 @@ export const entries: Entry[] = [
       "My senior high capstone: an attendance system that recognizes faces to record who is present.",
   },
   {
-    slug: "scroll-animations",
-    name: "Scroll Animations",
-    sub: "Motion experiment",
+    slug: "one-tap",
+    name: "One Tap",
+    sub: "How a booking works",
     group: "beyond",
     art: "wordmark",
-    wordmark: "Scroll",
-    small: "motion",
+    wordmark: "One tap",
     tint: "linear-gradient(160deg,#fdba74,#f472b6)",
-    intro:
-      "Experiments with scroll-driven motion, like a hero section where the sun moves as you scroll.",
+    intro: "What happens after a guest taps Confirm Booking on Oceano Con Vista, told by scrolling.",
   },
   {
     slug: "it-support",
