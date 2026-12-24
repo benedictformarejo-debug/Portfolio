@@ -1,0 +1,48 @@
+/* stack */
+.arc-stack{--hue:228;grid-column:span 7;grid-row:span 2;min-height:640px;background:linear-gradient(hsl(var(--hue) 70% 96%),hsl(calc(var(--hue) + 40) 70% 90%))}
+.arc-stack canvas{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.arc-stack header{position:relative}
+.st-score{position:absolute;top:18px;right:26px;font-size:76px;font-weight:600;letter-spacing:-.06em;line-height:1;font-variant-numeric:tabular-nums;opacity:0;transition:opacity .3s;animation:bump .4s var(--spring)}
+.st-score[data-on=true]{opacity:1}
+@keyframes bump{from{scale:1.14}}
+.st-hint{position:absolute;left:50%;bottom:30px;translate:-50% 8px;padding:12px 22px;border-radius:26px;font-size:15px;font-weight:600;white-space:nowrap;color:#fff;background:#1d1d1f;opacity:0;transition:opacity .3s,translate .45s var(--soft)}
+.st-hint[data-on=true]{opacity:1;translate:-50% 0;transition-delay:.15s}
+.play .st-pad{position:absolute;inset:0;border-radius:inherit;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.play .st-pad[data-playing=true]{touch-action:none}
+.play .st-pad:focus-visible,.play .re-pad:focus-visible{outline-offset:-7px}
+
+/* reaction */
+.arc-react{grid-column:span 5;gap:18px}
+.play .re-pad{flex:1;min-height:176px;border-radius:22px;display:grid;place-items:center;text-align:center;color:#fff;background:#5f6fe8;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:background .35s,scale .25s var(--soft)}
+.re-pad:active{scale:.98}
+.play .re-pad[data-phase=wait]{background:#3a3a3f;touch-action:none}
+.play .re-pad[data-phase=go]{background:#1f9d55;touch-action:none;transition:none}
+.play .re-pad[data-phase=early]{background:#cf4a3c}.play .re-pad[data-phase=done]{background:#1f9d55}
+.re-pad span{animation:rise .35s var(--soft)}.re-pad[data-phase=go] span{animation:none}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.re-pad b{display:block;font-size:34px;font-weight:600;letter-spacing:-.045em;line-height:1.15;font-variant-numeric:tabular-nums}.re-pad small{font-size:14px;opacity:.86}
+
+/* memory */
+.arc-memory{grid-column:span 5;gap:18px}
+.arc-memory header{display:flex;justify-content:space-between;align-items:center}
+.play .me-again{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--line);transition:scale .2s}
+.me-again svg{width:18px;height:18px;transition:rotate .5s var(--soft)}.me-again:active{scale:.92}.me-again:active svg{rotate:-90deg;transition-duration:.1s}
+.me-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.play .me-card{aspect-ratio:1/1.06;perspective:600px;touch-action:manipulation;border-radius:18px;transition:scale .2s}
+.me-card:active{scale:.95}
+.me-flip{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .5s var(--soft)}
+.me-card[data-up=true] .me-flip{transform:rotateY(180deg)}
+.me-flip i{position:absolute;inset:0;display:grid;place-items:center;border-radius:18px;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.me-back{background:radial-gradient(circle,rgba(255,255,255,.55) 0 13%,transparent 14%),linear-gradient(150deg,#93a0f5,#5f6fe8)}
+.me-face{transform:rotateY(180deg);color:var(--c);background:color-mix(in srgb,var(--c) 15%,var(--canvas))}
+.me-face svg{width:44%;height:44%}
+.me-card[data-found=true]{animation:pair .5s .2s var(--spring)}
+.me-grid[data-won=true] .me-card{animation:hop .55s calc(.3s + var(--i)*45ms) var(--soft)}
+@keyframes pair{40%{scale:1.1}}@keyframes hop{40%{transform:translateY(-12px)}}
+
+@media (prefers-color-scheme:dark){
+  .arc-stack{background:linear-gradient(hsl(var(--hue) 26% 13%),hsl(calc(var(--hue) + 40) 32% 19%))}
+  .st-hint{color:#1d1d1f;background:#fff}
+}
+@media (max-width:900px){.arc-stack{min-height:min(74vh,540px)}.st-score{font-size:62px;right:20px}.re-pad{min-height:200px}}
+@media (prefers-reduced-motion:reduce){.play .st-score,.play .re-pad span,.play .me-card{animation:none!important}.me-flip,.snd-knob,.st-hint{transition-duration:.01ms!important}}

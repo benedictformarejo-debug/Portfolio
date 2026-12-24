@@ -89,28 +89,25 @@ export const entries: Entry[] = [
   },
   {
     slug: "it-support",
-    image: "/motortrade.png",
-    name: "IT Support",
-    sub: "MotorTrade",
+    name: "Fix It",
+    sub: "IT support at MotorTrade",
     group: "beyond",
     art: "wordmark",
-    wordmark: "IT Support",
-    small: "MotorTrade",
+    wordmark: "Fix It",
+    small: "IT support",
     tint: "linear-gradient(160deg,#7dd3fc,#a5b4fc)",
     intro:
       "My first real IT work: as an assistant at MotorTrade during senior high school, I fixed broken PCs and helped staff with keyboard, mouse and internet problems.",
   },
   {
-    slug: "ui-experiments",
-    name: "UI Experiments",
-    sub: "Interface details",
+    slug: "tiny-arcade",
+    name: "Tiny Arcade",
+    sub: "Three mini games",
     group: "beyond",
     art: "wordmark",
-    wordmark: "UI",
-    small: "experiments",
+    wordmark: "Arcade",
     tint: "linear-gradient(160deg,#86efac,#38bdf8)",
-    intro:
-      "Small interface experiments I build to practice the details, like date pickers, chat and charts.",
+    intro: "Three small games with sounds made in code: stack the blocks, test your reactions and match the pairs.",
   },
 ];
 
