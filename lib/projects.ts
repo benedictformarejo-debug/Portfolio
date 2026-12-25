@@ -4,7 +4,7 @@ export type Entry = {
   sub: string;
   year?: string;
   group: "featured" | "craft" | "beyond";
-  art: "phone" | "browser" | "wordmark";
+  art: "phone" | "browser" | "wordmark" | "icon";
   wordmark?: string;
   small?: string;
   ratio?: string; // card aspect ratio, e.g. "4/3"
@@ -23,9 +23,9 @@ export const entries: Entry[] = [
     sub: "Resort booking app",
     year: "Capstone",
     group: "featured",
-    art: "phone",
-    screen: "oceano-hero-phone",
-    ratio: "4/5",
+    art: "browser",
+    screen: "oceano-hero",
+    ratio: "4/3",
     col: 0,
     intro:
       "A resort booking platform where guests reserve rooms, staff answer questions in real time, and admins see how the resort is doing.",
@@ -36,9 +36,8 @@ export const entries: Entry[] = [
     sub: "Trip planner app",
     year: "In progress",
     group: "craft",
-    art: "phone",
-    screen: "kuyog-trip",
-    ratio: "4/5",
+    art: "icon",
+    ratio: "14/9",
     col: 1,
     intro: "A trip planner that turns a barkada’s “drawing lang” into a real trip.",
   },
@@ -74,7 +73,7 @@ export const entries: Entry[] = [
     wordmark: "FaceTrack",
     small: "Attendance",
     ratio: "4/3.4",
-    col: 2,
+    col: 1,
     intro:
       "My senior high capstone: an attendance system that recognizes faces to record who is present.",
   },
