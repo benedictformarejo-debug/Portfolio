@@ -28,18 +28,28 @@ Built with React, Node.js, Supabase, PostgreSQL, GSAP and Framer Motion. Its cod
 - GSAP for the scroll animation
 - [Remotion](https://www.remotion.dev) for the motion clips, made in a separate project
 
-## Run it locally
+## Set up on a new device
 
-You need Node.js 20.9 or newer.
+1. Install [Git](https://git-scm.com) and [Node.js 24](https://nodejs.org).
+2. Download the project:
 
-```bash
-git clone https://github.com/benedictformarejo-debug/portfolio.git
-cd portfolio
-npm install
-npm run dev
-```
+   ```bash
+   git clone https://github.com/benedictformarejo-debug/portfolio.git
+   ```
 
-Then open [localhost:3000](http://localhost:3000).
+3. Install everything:
+
+   ```bash
+   cd portfolio && npm ci
+   ```
+
+4. Start it:
+
+   ```bash
+   npm run dev
+   ```
+
+Then open [localhost:3000](http://localhost:3000). There are no passwords or keys to set up. Press Ctrl + C to stop it.
 
 | Folder | What's inside |
 | --- | --- |
