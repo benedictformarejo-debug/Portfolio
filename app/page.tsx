@@ -1,7 +1,8 @@
+import Beyond from "../components/Beyond";
 import LiveClock from "../components/LiveClock";
 import Logos, { AI } from "../components/Logos";
-import Marquee from "../components/Marquee";
 import ProjectCard from "../components/ProjectCard";
+import Talk from "../components/Talk";
 import { entries } from "../lib/projects";
 
 export default function Home() {
@@ -39,8 +40,10 @@ export default function Home() {
 
       <div className="rule" style={{ marginTop: 72 }}>
         <span className="label">Beyond the grid</span>
-        <Marquee />
+        <Beyond />
       </div>
+
+      <Talk />
     </div>
   );
 }

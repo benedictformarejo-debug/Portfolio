@@ -1,0 +1,52 @@
+.by-thumb{position:relative;aspect-ratio:4/3;box-shadow:var(--lift)}
+.by-thumb svg:not(.lucide){display:block;width:100%;height:100%;fill:none}
+.by text{font-size:12.5px;font-weight:600;letter-spacing:-.02em;fill:#fff;text-anchor:middle}
+.by-play{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:5px;padding:6px 12px 6px 10px;border-radius:20px;font-size:13px;font-weight:600;letter-spacing:-.01em;line-height:1.3;color:#1a1a1a;background:rgba(255,255,255,.92);box-shadow:0 6px 16px -6px rgba(0,0,0,.35)}
+.by-play svg{width:11px;height:11px;fill:currentColor}
+
+/* One Tap: 7s */
+.by-ask,.by-finger,.by-ring{opacity:0}
+.by-done path{stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.by-finger{fill:rgba(30,32,40,.34);stroke:#fff;stroke-width:2.5}.by-ring{stroke:#fff;stroke-width:3}
+.by-button,.by-finger,.by-ring{transform-box:fill-box;transform-origin:center}
+.by-button{animation:by-button 7s infinite}.by-ask{animation:by-ask 7s infinite}.by-done{animation:by-done 7s infinite}.by-finger{animation:by-finger 7s infinite}.by-ring{animation:by-ring 7s infinite}
+@keyframes by-button{0%,28%{fill:#455d58;transform:none}31%{fill:#3b514c;transform:scale(.95)}37%,90%{fill:#2fa86a;transform:none}97%,100%{fill:#455d58}}
+@keyframes by-ask{0%,31%{opacity:1}35%,95%{opacity:0}100%{opacity:1}}
+@keyframes by-done{0%,34%{opacity:0;transform:translateY(8px);animation-timing-function:cubic-bezier(.2,.8,.2,1)}42%,90%{opacity:1;transform:none}94%{opacity:0;transform:none}100%{opacity:0;transform:translateY(8px)}}
+@keyframes by-finger{0%,6%{opacity:0;transform:translate(46px,64px);animation-timing-function:cubic-bezier(.3,.7,.2,1)}24%{opacity:1;transform:none}30%{opacity:1;transform:scale(.8)}35%{opacity:1;transform:none;animation-timing-function:ease-in}46%,100%{opacity:0;transform:translate(34px,56px)}}
+@keyframes by-ring{0%,30%{opacity:.8;transform:scale(.6);animation-timing-function:ease-out}31%{opacity:.8}46%,100%{opacity:0;transform:scale(2.4)}0%,29%{opacity:0}}
+
+/* Fix It: 9s */
+.by-wire{animation:by-wire 9s calc(var(--i)*70ms) infinite both}
+@keyframes by-wire{0%,8%{transform:translateX(var(--from));animation-timing-function:cubic-bezier(.45,0,.15,1)}30%,88%{transform:none;animation-timing-function:cubic-bezier(.45,0,.15,1)}100%{transform:translateX(var(--from))}}
+.by-clip{animation:by-clip 9s infinite both}
+@keyframes by-clip{0%,36%{transform:translateY(-210px);animation-timing-function:cubic-bezier(.2,.8,.2,1)}50%,82%{transform:none;animation-timing-function:cubic-bezier(.6,0,.8,.3)}90%,100%{transform:translateY(-210px)}}
+.by-tester{animation:by-tester 9s infinite both}
+@keyframes by-tester{0%,48%{opacity:0;transform:translateY(-12px);animation-timing-function:cubic-bezier(.2,.8,.2,1)}54%,79%{opacity:1;transform:none}84%,100%{opacity:0;transform:translateY(-12px)}}
+.by-light{fill:#3ddc78;animation:by-light 9s calc(var(--i)*110ms) infinite both}
+@keyframes by-light{0%,54%{fill:#565a66}56%,88%{fill:#3ddc78}90%,100%{fill:#565a66}}
+
+/* Tiny Arcade: 8s */
+.by-stack{animation:by-stack 8s infinite both}
+@keyframes by-stack{0%{opacity:0}4%,91%{opacity:1}98%,100%{opacity:0}}
+.by-block{--x:calc(var(--side)*170px)}
+.b1{animation:by-b1 8s infinite both}.b2{animation:by-b2 8s infinite both}.b3{animation:by-b3 8s infinite both}.b4{animation:by-b4 8s infinite both}
+@keyframes by-b1{0%,6%{opacity:0;transform:translate(var(--x),-85px);animation-timing-function:cubic-bezier(.25,.6,.3,1)}10%{opacity:1}22%,100%{opacity:1;transform:none}}
+@keyframes by-b2{0%,24%{opacity:0;transform:translate(var(--x),-85px);animation-timing-function:cubic-bezier(.25,.6,.3,1)}28%{opacity:1}40%,100%{opacity:1;transform:none}}
+@keyframes by-b3{0%,42%{opacity:0;transform:translate(var(--x),-85px);animation-timing-function:cubic-bezier(.25,.6,.3,1)}46%{opacity:1}58%,100%{opacity:1;transform:none}}
+@keyframes by-b4{0%,60%{opacity:0;transform:translate(var(--x),-85px);animation-timing-function:cubic-bezier(.25,.6,.3,1)}64%{opacity:1}76%,100%{opacity:1;transform:none}}
+
+/* The ending */
+.talk{margin-top:112px;padding-top:88px;border-top:1px solid var(--line)}
+.talk h2{font-size:clamp(38px,6.4vw,80px);font-weight:600;letter-spacing:-.055em;line-height:1.04;color:var(--fg2);text-wrap:balance}
+.talk h2 b{display:block;font-weight:inherit;color:var(--fg)}
+.talk-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
+.talk-row>*{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:0;border-radius:24px;font:inherit;font-size:16px;font-weight:500;letter-spacing:-.02em;color:var(--fg);background:none;cursor:pointer;transition:scale .25s cubic-bezier(.2,.8,.2,1),background .2s,color .2s;-webkit-tap-highlight-color:transparent}
+.talk-row>*:active{scale:.97}.talk-row>*:focus-visible,.by .card:focus-visible .thumb{outline:2px solid #5f6fe8;outline-offset:3px}
+.talk-row svg{width:16px;height:16px;flex:none}
+.talk-row .talk-main{color:var(--bg);background:var(--fg)}
+.talk-row .talk-copy{background:color-mix(in srgb,var(--fg) 6%,var(--bg))}.talk-row .talk-copy:hover{background:color-mix(in srgb,var(--fg) 10%,var(--bg))}
+.talk-row .talk-link{margin-right:8px;padding:0;color:var(--fg2)}.talk-row .talk-link:hover{color:var(--fg)}
+.main:has(.talk) .foot-contact{display:none} /* the ending already has these links */
+@media (max-width:900px){.talk{margin-top:80px;padding-top:64px}.talk-row{margin-top:32px}}
+@media (prefers-reduced-motion:reduce){.by-thumb svg *{animation:none!important}.talk-row>*{transition:none}}
