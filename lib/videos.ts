@@ -26,6 +26,7 @@ const stills: Record<string, { src: string; bg: string; foot?: string; full?: bo
   "kuyog-friends": { src: "/kuyog/friends.jpg", bg: "#f3f6fb", full: true, light: true },
   "kuyog-ambag": { src: "/kuyog/ambag.jpg", bg: "#f3f6fb", full: true, light: true },
   "kuyog-ambag-dark": { src: "/kuyog/ambag-dark.jpg", bg: "#0b1222", full: true },
+  "shookt": { src: "/shookt/home.jpg", bg: "#fff" },
   "oceano-dashboard": { src: "/oceano/dashboard.jpg", bg: "#fff" },
 };
 export const stillFor = (name?: string) => (name ? stills[name] : undefined);

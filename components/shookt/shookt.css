@@ -1,0 +1,32 @@
+.sk{--sk-paper:#f6f0e0;--sk-ink:#22304a;--sk-dim:#6c634e;--sk-rule:#ded3ba;--sk-hot:#c93d2b;--sk-you:#1f6fe8}
+@media(prefers-color-scheme:dark){.sk{--sk-paper:#1f1c16;--sk-ink:#f1e8d3;--sk-dim:#b5aa90;--sk-rule:#39342a;--sk-hot:#ff8463;--sk-you:#6aa8ff}}
+/* Top: the name on earthquake paper, with the real site lying over its edge */
+.sk-top{position:relative;margin-top:36px;padding:clamp(40px,6vw,76px) clamp(22px,5vw,64px) clamp(120px,21vw,270px);border-radius:36px;background:var(--sk-paper);color:var(--sk-ink);overflow:hidden}
+.sk-top h1{font-size:clamp(68px,14vw,184px);line-height:.95;letter-spacing:-.06em;font-weight:700}
+.sk-top>p{position:relative;margin-top:clamp(12px,2vw,22px);font-size:clamp(18px,2.1vw,26px);line-height:1.3;letter-spacing:-.03em;color:var(--sk-dim)}
+.sk-logo{position:relative;z-index:1;display:inline-flex;align-items:baseline;white-space:nowrap}.sk-logo svg{width:.6em;height:.6em;overflow:visible;transform:translateY(.055em)}
+.sk-quake{color:var(--sk-hot)}.sk-ripple{fill:none;stroke:currentColor;stroke-width:1.6;opacity:0;animation:sk-ripple 5s infinite ease-out}.sk-ripple+.sk-ripple{animation-delay:.35s}
+.sk-you{animation:sk-wobble 5s infinite}
+@keyframes sk-ripple{0%,6%{transform:scale(.36);opacity:0}12%{opacity:.6}42%,100%{transform:scale(1.15);opacity:0}}
+@keyframes sk-wobble{0%,15%,33%,100%{transform:none}18%{transform:translateX(-3px)}21%{transform:translateX(3px)}24%{transform:translateX(-2px)}28%{transform:translateX(1.4px)}}
+.sk-name{display:flex;align-items:center}.sk-line{flex:1;min-width:0;height:clamp(80px,13vw,170px);margin:.6vw calc(-1*clamp(22px,5vw,64px)) 0 18px}.sk-line path{fill:none;stroke:var(--sk-hot);stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-dasharray:1;animation:sk-draw 3.6s .2s cubic-bezier(.4,0,.3,1) backwards}
+@keyframes sk-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.sk-window{position:relative;display:grid;justify-items:center;margin:calc(-1*clamp(96px,18vw,230px)) 0 72px}.sk-window .win{width:88%}
+/* Each part opens with a question on the left and its answer on the right */
+.sk-ask{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end;margin-top:clamp(88px,11vw,136px)}
+.sk-ask h2{font-size:clamp(36px,5.6vw,72px);line-height:1;letter-spacing:-.055em;font-weight:600;text-wrap:balance}.sk-ask p{max-width:32em;color:var(--fg2);font-size:16px}
+.sk-strength{margin-top:36px}.sk-sheet{position:relative;height:300px;border-radius:30px;overflow:hidden;color:var(--sk-ink);background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),var(--sk-rule) calc(12.5% - 1px) 12.5%) var(--sk-paper)}
+.sk-sheet svg{position:absolute;inset:0;width:100%;height:100%}.sk-sheet path{fill:none;stroke:var(--sk-ink);stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}.sk-sheet path[data-hot=true]{stroke:var(--sk-hot)}
+.sk-sheet strong{position:absolute;left:28px;top:20px;font-size:64px;line-height:1;letter-spacing:-.06em;font-variant-numeric:tabular-nums}.sk-sheet em{position:absolute;left:30px;bottom:22px;font-style:normal;font-weight:500;color:var(--sk-hot)}
+.sk-strength input{display:block;width:100%;height:44px;margin:12px 0 4px;accent-color:var(--sk-hot);cursor:grab}
+.sk-strength p{min-height:3.2em;font-size:18px;letter-spacing:-.02em;color:var(--fg2)}.sk-strength b{color:var(--fg);font-weight:600}
+.sk-paper{margin:36px 0 0;padding:clamp(18px,4vw,48px);border-radius:30px;background:#f6f0e0}.sk-paper img{display:block;width:100%;height:auto;}
+.sk-note{margin-top:14px;font-size:13px;color:var(--fg2)}
+.sk-break{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(20px,5vw,72px);margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.sk-break [role=group]{display:flex;flex-direction:column;align-items:flex-start;gap:4px}.sk-break button{min-height:44px;padding:0 18px;margin-left:-18px;border:0;border-radius:22px;background:none;color:var(--fg2);font:inherit;font-size:16px;letter-spacing:-.015em;cursor:pointer;transition:background .25s,color .25s}
+.sk-break button:hover{color:var(--fg)}.sk-break button[aria-pressed=true]{background:var(--fg);color:var(--bg)}.sk-break button:focus-visible,.sk-strength input:focus-visible{outline:2px solid var(--sk-you);outline-offset:2px}
+.sk-break [aria-live]{min-height:212px}.sk-break [aria-live]>div{animation:in .45s ease both}.sk-break .say{font-size:clamp(22px,2.9vw,34px);line-height:1.24;letter-spacing:-.035em;color:var(--fg)}.sk-break .say+p{margin-top:16px;color:var(--fg2)}
+.sk-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,5vw,72px);margin:36px 0 0}.sk-facts div{padding:18px 0;border-top:1px solid var(--line)}.sk-facts dt{font-weight:600;font-size:16px;letter-spacing:-.02em}.sk-facts dd{margin:4px 0 0;color:var(--fg2);font-size:14px}.sk-facts a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:900px){.sk-window .win{width:92%}.sk-ask{grid-template-columns:1fr;align-items:start}}
+@media(max-width:760px){.sk-top,.sk-sheet,.sk-paper{border-radius:26px}.sk-sheet{height:220px}.sk-sheet strong{left:18px;top:16px;font-size:40px}.sk-sheet em{left:18px}.sk-line{display:none}.sk-break{grid-template-columns:1fr}.sk-break [role=group]{flex-flow:row wrap}.sk-break button{margin:0;padding:0 14px;font-size:15px}.sk-facts{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sk-ripple,.sk-you,.sk-line path,.sk-break [aria-live]>div{animation:none}}

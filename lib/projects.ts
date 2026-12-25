@@ -42,6 +42,18 @@ export const entries: Entry[] = [
     intro: "A trip planner that turns a barkada’s “drawing lang” into a real trip.",
   },
   {
+    slug: "shookt",
+    name: "Shookt",
+    sub: "Live earthquake site",
+    year: "In progress",
+    group: "craft",
+    art: "browser",
+    screen: "shookt",
+    ratio: "4/3",
+    col: 2,
+    intro: "A website that answers “Did you feel that?” with live earthquake data for the Philippines.",
+  },
+  {
     slug: "expense-tracker",
     name: "Expense Tracker",
     sub: "Web app",
@@ -52,17 +64,6 @@ export const entries: Entry[] = [
     col: 0,
     intro:
       "A web app for tracking where your money goes, built to make logging an expense quick.",
-  },
-  {
-    slug: "disaster-info",
-    name: "Disaster Info App",
-    sub: "Information app",
-    group: "craft",
-    art: "browser",
-    ratio: "4/3",
-    col: 2,
-    intro:
-      "An app that puts disaster information in one place so people can find it quickly.",
   },
   {
     slug: "face-attendance",

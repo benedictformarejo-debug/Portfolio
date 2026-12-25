@@ -18,7 +18,7 @@ Built with React, Node.js, Supabase, PostgreSQL, GSAP and Framer Motion. Its cod
 
 - **Kuyog:** a trip planner app for barkadas, built with React Native and Expo. Still in progress.
 - **Expense Tracker:** a web app that makes logging an expense quick.
-- **Disaster Info App:** disaster information in one place, so people can find it quickly.
+- **Shookt:** a website that answers “Did you feel that?” with live earthquake data for the Philippines. Still in progress.
 - **Face Recognition Attendance:** my senior high capstone, which recognizes faces to record who is present.
 
 ## How this site is built
