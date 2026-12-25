@@ -16,8 +16,8 @@ Built with React, Node.js, Supabase, PostgreSQL, GSAP and Framer Motion. Its cod
 
 ## Other projects
 
+- **Kuyog:** a trip planner app for barkadas, built with React Native and Expo. Still in progress.
 - **Expense Tracker:** a web app that makes logging an expense quick.
-- **DealDOUGH:** a web project from when I was learning full-stack development.
 - **Disaster Info App:** disaster information in one place, so people can find it quickly.
 - **Face Recognition Attendance:** my senior high capstone, which recognizes faces to record who is present.
 

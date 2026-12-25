@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Copy, Lock, PanelLeft, Plus, RotateCw, Share } from "lucide-react";
 import { stillFor, videoFor } from "../lib/videos";
 import LoopVideo from "./LoopVideo";
@@ -9,6 +9,7 @@ type Props = {
   label?: string; // describes the screen for screen readers
   address?: string; // browser only: text in the address bar
   style?: CSSProperties;
+  children?: ReactNode; // drawn on the screen instead of a video or screenshot
 };
 
 function SafariBar({ address }: { address?: string }) {
@@ -39,23 +40,24 @@ function StatusBar() {
 }
 
 // An iPhone or a Safari window. It plays its video, or shows a screenshot, or a gradient if there is neither.
-export default function Mockup({ kind, video, label = "", address, style }: Props) {
+export default function Mockup({ kind, video, label = "", address, style, children }: Props) {
   const src = videoFor(video);
   const still = stillFor(video);
   const phone = kind === "phone";
+  const full = still?.full || children;
   return (
     <div className={phone ? "dev" : "win"} style={style}>
       {!phone && <SafariBar address={address} />}
-      <div className={still?.full ? "glass full" : "glass"} style={still && { background: `linear-gradient(${still.bg} 50%, ${still.foot ?? still.bg} 50%)` }}>
+      <div className={full ? `glass full${still?.light ? " light" : ""}` : "glass"} style={still && { background: `linear-gradient(${still.bg} 50%, ${still.foot ?? still.bg} 50%)` }}>
         {phone && <StatusBar />}
-        {src ? (
+        {children ?? (src ? (
           <LoopVideo src={src} poster={still?.src} label={label} />
         ) : still ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img className="screen" src={still.src} alt={label} />
         ) : (
           <i />
-        )}
+        ))}
         {phone && <span className="home-bar" />}
       </div>
     </div>

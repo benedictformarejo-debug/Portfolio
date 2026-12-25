@@ -84,7 +84,7 @@ h1,h2,h3,p{margin:0}
 .glass{position:absolute;overflow:hidden;background:#fff}
 .dev .glass{inset:3.6cqw;border-radius:13.6cqw;padding:12.4cqw 0 6cqw}
 .dev .glass:has(video){padding-bottom:0} /* phone clips are 780x1620 and run behind the home bar */
-.dev .full{padding:0}.full .status{color:#fff}.full .home-bar{background:#fff}
+.dev .full{padding:0}.full .status{color:#fff}.full .home-bar{background:#fff}.full.light .status{color:#14213d}.full.light .home-bar{background:#14213d}
 .home-bar{position:absolute;bottom:2cqw;left:50%;width:34cqw;height:1.25cqw;margin-left:-17cqw;border-radius:1cqw;background:#0a0a0b}
 .win .glass{inset:4.8cqw 0 0}
 .status{position:absolute;top:3cqw;left:0;right:0;display:flex;align-items:center;justify-content:space-between;height:8cqw;padding:0 7.5cqw 0 11cqw;color:#111;font-size:4.3cqw;font-weight:600;letter-spacing:-.02em}
